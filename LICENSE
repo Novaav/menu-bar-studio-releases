@@ -1,0 +1,34 @@
+Menu Bar Studio -- Freeware Licence, version 1
+
+Copyright (c) 2026 Nova Zandkarimi. All rights reserved except as expressly granted below.
+
+1. Grant. You may download the Menu Bar Studio application ("the App") from the official releases page, install it and use it free of charge, for any
+   lawful purpose, on any Mac that you own or control. You may keep backup copies for your own use on those Macs.
+
+2. Official source only. The App is distributed only through https://github.com/Novaav/menu-bar-studio-releases/releases and through the update feed
+   the App itself uses. If you want someone else to have the App, send them a link to that page. You may not upload, host, mirror, repackage or
+   otherwise redistribute copies of the App (including on other websites, file-sharing services, app stores or package managers) or include it in
+   another product, without the author's prior written permission.
+
+3. Restrictions. Except to the extent that applicable law gives you a right that a contract cannot take away, you may not: (a) sell, rent, lease or
+   charge for the App or for access to it; (b) modify the App or create derivative works from it; (c) reverse engineer, decompile or disassemble
+   it; (d) remove or alter any notice, licence text or signature in it; (e) use the App's name or icon to suggest that the author endorses you or
+   your product.
+
+4. No source. The source code is not licensed to you and is not published. Nothing in this licence gives you any right to it.
+
+5. Third-party components. This licence covers only the App's own code and assets. The App includes third-party software, listed in
+   THIRD_PARTY_NOTICES.md and inside the App at Contents/Resources/THIRD_PARTY_NOTICES.txt; each component is under its own licence, which this
+   licence does not restrict, and the author claims no ownership of it.
+
+6. Updates. The App contacts the update service only when you choose Check for Updates. An update you install is covered by the licence published
+   with that version.
+
+7. No warranty. THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE APP
+   OR ITS USE, INCLUDING LOSS OF DATA.
+
+9. Termination. This licence ends automatically if you breach it. You must then stop using the App and delete your copies. Sections 4 to 9 survive
+   termination.
