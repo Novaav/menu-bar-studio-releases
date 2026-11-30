@@ -1,13 +1,13 @@
 # Menu Bar Studio
 
-> **Status: pre-release.** No public build has been published yet. The application source is in a separate, private repository; this repository
-> holds the downloads, the update feed and the documentation.
+> **Current version: 1.1.0 (build 15)**, published under [Releases](https://github.com/Novaav/menu-bar-studio-releases/releases). macOS 13 or later, Apple silicon (arm64) only, **not notarized**, updates only when you ask.
+> The application source is in a separate, private repository; this repository holds the downloads, the update feed and the documentation.
 
 A small macOS app that adds its own customizable status items to the menu bar: battery, Wi-Fi, weather, Spotlight search and a control hub.
 It reads only your own Mac's data and keeps its settings in its own preferences. It has no account, no telemetry and no analytics.
 
 ## Versions
-The first public version will be **1.1.0 (build 15)**. The author's earlier 1.0.0 was a private build for one Mac; it is not published here and it cannot
+The first public version is **1.1.0 (build 15)**. The author's earlier 1.0.0 was a private build for one Mac; it is not published here and it cannot
 update itself. If you are not the author, ignore it: you start with 1.1.0.
 
 ## Requirements
@@ -44,7 +44,7 @@ Updates use [Sparkle](https://sparkle-project.org). Nothing is checked in the ba
 
 Those servers can see your IP address and the app's name and version. Sparkle verifies an EdDSA signature on the downloaded archive against a public
 key built into the app and rejects an archive that fails (observed in testing with a test key and a deliberately altered archive). The matching
-private key will be held only by the author.
+private key is held only by the author.
 
 ## Privacy
 - No account, telemetry or analytics. No Screen Recording permission. Launch at Login is off until you switch it on.
@@ -73,8 +73,10 @@ with no guaranteed response time. Please do not post private information.
 Verified by the author on one Mac, in an isolated test build: a real end-to-end update (signed archive downloaded over HTTPS, verified, installed and
 relaunched, settings kept); refusal of a deliberately altered archive and of a missing archive; 444 automated tests; strict-concurrency and Swift 6 builds
 without warnings.
-**Not yet verified:** installation on another Mac and the first-install steps above; an update through the GitHub download redirect; updates signed with the
-production key; full VoiceOver and keyboard operation of every panel; Increase Contrast and Reduce Transparency.
+Also verified for the published 1.1.0: the download from this repository's Releases (through GitHub's redirect) is byte-identical to the author's packaged archive
+(SHA-256 in the release notes), its EdDSA signature validates against the production public key, and the live update feed points to it.
+**Not yet verified:** installation on another Mac and the first-install steps above; installing an update with the production key through the GitHub download redirect
+(the first such update will be a later release); full VoiceOver and keyboard operation of every panel; Increase Contrast and Reduce Transparency.
 
 ## Licence
 Free to use, proprietary, source not available; download only from this repository's Releases. See `LICENSE` and `THIRD_PARTY_NOTICES.md`.
