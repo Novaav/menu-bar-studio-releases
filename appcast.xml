@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Menu Bar Studio</title>
+    <item>
+      <title>Menu Bar Studio 1.1.0</title>
+      <pubDate>Mon, 30 Nov 2026 15:07:14 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Novaav/menu-bar-studio-releases/releases/download/v1.1.0/MenuBarStudio-1.1.0-15.zip" length="2177874" type="application/octet-stream" sparkle:edSignature="LmF8RBFUTyZ1P0AeYw7SwdfHVu2N8AjOZ54LLWwrZfykyubGqXdvCWM7EuHVW4ERwv60V2qKVy/WiEpNk9qrCA=="/>
+    </item>
+  </channel>
+</rss>
