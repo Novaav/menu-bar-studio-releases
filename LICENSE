@@ -15,7 +15,9 @@ Copyright (c) 2026 Nova Zandkarimi. All rights reserved except as expressly gran
    it; (d) remove or alter any notice, licence text or signature in it; (e) use the App's name or icon to suggest that the author endorses you or
    your product.
 
-4. No source. The source code is not licensed to you and is not published. Nothing in this licence gives you any right to it.
+4. No source. The source code is not licensed to you. The complete application source is not published; the author may show selected excerpts of it for
+   evaluation. Nothing in this licence gives you any right to the source code, including any excerpt shown. This section does not limit any right
+   you have under applicable law or under GitHub's terms for content hosted on GitHub.
 
 5. Third-party components. This licence covers only the App's own code and assets. The App includes third-party software, listed in
    THIRD_PARTY_NOTICES.md and inside the App at Contents/Resources/THIRD_PARTY_NOTICES.txt; each component is under its own licence, which this

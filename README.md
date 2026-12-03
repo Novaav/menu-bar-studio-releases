@@ -1,7 +1,7 @@
 # Menu Bar Studio
 
 > **Current version: 1.1.0 (build 15)**, published under [Releases](https://github.com/Novaav/menu-bar-studio-releases/releases). macOS 13 or later, Apple silicon (arm64) only, **not notarized**, updates only when you ask.
-> The application source is in a separate, private repository; this repository holds the downloads, the update feed and the documentation.
+> The complete application source is in a separate, private repository; this repository holds the downloads, the update feed and the documentation.
 
 A small macOS app that adds its own customizable status items to the menu bar: battery, Wi-Fi, weather, Spotlight search and a control hub.
 It reads only your own Mac's data and keeps its settings in its own preferences. It has no account, no telemetry and no analytics.
@@ -79,4 +79,4 @@ Also verified for the published 1.1.0: the download from this repository's Relea
 (the first such update will be a later release); full VoiceOver and keyboard operation of every panel; Increase Contrast and Reduce Transparency.
 
 ## Licence
-Free to use, proprietary, source not available; download only from this repository's Releases. See `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+Free to use and proprietary. The complete application source is not published; selected excerpts may be shown for evaluation. The app's licence grants no rights to the source and does not limit rights under applicable law or GitHub's terms. Download only from this repository's Releases. See `LICENSE` and `THIRD_PARTY_NOTICES.md`.
